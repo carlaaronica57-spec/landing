@@ -1,0 +1,129 @@
+body {
+  font-family: Overpass, sans-serif;
+  margin: 0;
+  background-color: #F7F9FC; /* Un fond légèrement gris pour faire ressortir les cartes blanches */
+}
+
+h1, h2, h3 {
+  color: #404042;
+  font-family: Chivo, sans-serif;
+}
+
+p {
+  color: #404042;
+  opacity: .7;
+}
+
+.container {
+  width: 800px;
+  margin: auto;
+}
+
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 45px;
+  margin: 0;
+}
+
+.banner p {
+  color: white;
+  font-size: 24px;
+}
+
+.button-blue {
+  background-color: #1A48E3;
+  color: white;
+  padding: 16px 48px;
+  border-radius: 4px;
+  display: inline-block;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.button-blue:hover {
+  background-color: #0D1EC6;
+  color: white;
+}
+
+.card-white {
+  background: white;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  width: 200px;
+  text-align: center;
+  padding: 24px;
+  margin: 16px 8px; /* Un peu d'espace au-dessus et en dessous */
+}
+
+.card-white img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card-white h3 {
+  margin-bottom: 0;
+}
+
+.footer {
+  background: #404042;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.footer p {
+  color: white;
+}
+/* --- Ajoute cela tout en bas de ton fichier style.css --- */
+
+.cards {
+  display: grid; /* Active le mode Grille */
+  grid-template-columns: 1fr 1fr 1fr; /* Crée 3 colonnes de tailles égales */
+  grid-gap: 16px; /* Ajoute un espace de 16px entre les cartes */
+}
+/* ==========================================
+   DÉFI OPTIONNEL : RESPONSIVE DESIGN
+   ========================================== */
+
+/* 1. Media Queries pour les Cartes (Smartphones & Tablettes) */
+/* Si l'écran fait moins de 800px de large : on empile les cartes sur 1 seule colonne */
+@media (max-width: 800px) {
+  .cards {
+    grid-template-columns: 1fr; /* Passe de 3 colonnes à 1 seule colonne */
+  }
+  
+  .card-white {
+    width: auto; /* Permet aux cartes de prendre toute la largeur disponible */
+  }
+}
+
+/* 2. Media Queries pour le Container (Largeur adaptative) */
+/* Sur les écrans de taille moyenne (min 500px), le site fait 400px de large */
+@media (min-width: 500px) {
+  .container {
+    width: 400px;
+  }
+}
+
+/* Sur les grands écrans (min 800px), le site s'élargit à 600px */
+@media (min-width: 800px) {
+  .container {
+    width: 600px;
+  }
+}
+
+/* Sur les très grands écrans d'ordinateur (min 1000px), le site fait sa taille maximale : 800px */
+@media (min-width: 1000px) {
+  .container {
+    width: 800px;
+  }
+}
